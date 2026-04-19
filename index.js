@@ -7,7 +7,7 @@
    https://www.halodoc.com/kesehatan/tanaman-herbal?srsltid=AfmBOopkqD9lmRgqDXR4FDBc-of0AjN74ObmFbbsW55aP_QLUMvWosjd
 
    Source Code:
-   <github_url>
+   https://github.com/yellow-env/Tanaman-herbal
 
    Author     :
    @yellowhoshino
